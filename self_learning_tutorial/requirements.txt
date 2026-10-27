@@ -1,8 +1,9 @@
+db-dtypes
+google-cloud-bigquery
 matplotlib==3.11.2
 numpy==2.5.4
 pandas==3.1.0
-protobuf==7.36.2
+pyarrow
 python-dotenv==1.2.4
 scikit_learn==1.9.1
-scipy==1.18.1
 statsmodels==0.15.0
