@@ -42,6 +42,21 @@ If you like to work on LLM related topics. Here is the [summary I wrote](NIPSSum
 [Temporal patient data encoding](https://arxiv.org/pdf/2011.11235.pdf)
 [Confounding factor identification](https://arxiv.org/pdf/2011.08753.pdf)
 
+### LLLM Agents (Research Frontend)
+[CoALA, could be a framework which can be used for LLM agent for healthcare domain](https://arxiv.org/abs/2309.02427)
+[World Model, This one is more for robot agents, not sure how to apply it to healthcare.](https://arxiv.org/pdf/2305.14992.pdf)
+[LLM and social reasoning](https://arxiv.org/pdf/2306.15448.pdf)
+[Dissecting CoT](https://arxiv.org/pdf/2305.18869.pdf)
+[Meta in context learning](https://arxiv.org/abs/2110.15943)
+[Large Language model meets world model](https://arxiv.org/pdf/2305.10626.pdf)
+[In-context reasoning](https://arxiv.org/pdf/2305.06349.pdf)
+[PlanBench, benchmark for planning of LLM (but more for robotics)](https://arxiv.org/abs/2206.10498)
+[Interactive planning in Openworld](https://arxiv.org/abs/2302.01560)
+[Concept grounding in specific domains](https://openreview.net/attachment?id=sq4o3tjWaj&name=pdf)
+[Agent reasoning and planning](https://arxiv.org/pdf/2312.05230.pdf)
+[Knowledge graph in reasoning](https://proceedings.neurips.cc/paper_files/paper/2021/file/d367eef13f90793bd8121e2f675f0dc2-Paper.pdf)
+[Microsoft AutoGen agent for LLM (Go to Publications for ideas.)](https://www.microsoft.com/en-us/research/project/autogen/(Chi%20Wang))
+
 ## Project Steps
 
 ### Step 1: Form a Project Plan
