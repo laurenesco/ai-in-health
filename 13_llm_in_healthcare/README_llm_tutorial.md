@@ -20,7 +20,7 @@ In this tutorial, you will demonstrate how you apply generative AI technologies 
 
 [This paper from Nature](https://www.nature.com/articles/s43856-023-00370-1) has several application areas using LLMs which contain related references and hopefully can inspire your idea for your LLM tutorial.
 
-Once you have an idea of what you'd like to focus on, create prompts and use data (see note below) to see how you can apply LLMs to it. For full credit, you will need to try several [in-context learning](https://aclanthology.org/2022.deelio-1.10.pdf). and few-shot learning methods and [reasoning methods](https://github.com/atfortes/LLM-Reasoning-Papers). See the rubric below for more information. 
+Once you have an idea of what you'd like to focus on, create prompts and use data (see note below) to see how you can apply LLMs to it. For full credit, you will need to try several [in-context learning](https://aclanthology.org/2022.deelio-1.10.pdf) and few-shot learning methods and [reasoning methods](https://github.com/atfortes/LLM-Reasoning-Papers). See the rubric below for more information. 
 
 Note: Medical data can not be used or shared directly via OpenAI GPT API or the web interface. There are synthetic patient data that can be used with OpenAI GPT.
 
