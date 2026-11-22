@@ -27,6 +27,55 @@ Writing a report related to social sides of AI in Health (such as ethical, legal
 
 If you like to work on LLM related topics. Here is the [summary I wrote](NIPSSummary-1.txt) about the content I learned from NeurIPS2023 in New Orleans, which might be able to provide some ideas for your high-risk project.
 
+### Project Ideas from Professor
+
+- Alzheimer’s disease: Using DementiaBank speech data, students would develop speech/language models and RL-based adaptive question selection to estimate cognitive status from shorter answers and fewer questions. The project may later incorporate MRI/PET from ADNI to predict amyloid and tau burden; data: [DementiaBank](https://talkbank.org/dementia/access/) and [ADNI](https://adni.loni.usc.edu/data-samples/adni-data/).
+
+- Traumatic brain injury: Using TBIBank speech and transcript data, students would estimate functional and cognitive-communication status after TBI. Speech/language models and RL would be used to select fewer, more informative assessment tasks; data: [TBIBank](https://talkbank.org/tbi/access/).
+
+- Texas hospital data: Using Texas DSHS/THCIC inpatient, outpatient, and emergency-department encounter data, students would first explore large structured hospital records. Possible topics include outcome prediction, claims representation learning, and healthcare utilization or disparities analysis; data: [Inpatient](https://www.dshs.texas.gov/center-health-statistics/texas-health-care-information-collection/download-and-purchase-data/texas-inpatient-public-use-data-file-pudf), [Outpatient](https://www.dshs.texas.gov/chs/thcic/downloadandpurchasedata/outpatientPUDF), and [Emergency Department](https://www.dshs.texas.gov/center-health-statistics/texas-health-care-information-collection/download-and-purchase-data/texas-emergency-department-data-public-use-data-file).
+
+- Medical Training 
+    - Sequential diagnosis for medical training (https://arxiv.org/abs/2506.22405)
+    - Patient Simulator: Patient Psi: https://arxiv.org/abs/2405.19660; patientSim: https://openreview.net/forum?id=1THAjdP4QJ; roleplay-doh: https://aclanthology.org/2024.emnlp-main.591/; https://arxiv.org/abs/2505.02428
+    - MedSimAI: https://arxiv.org/abs/2503.05793; https://arxiv.org/pdf/2501.13957
+    - CultureLLM: https://arxiv.org/pdf/2402.10946
+
+- Thematic Analysis for Medical Transcript
+    - TA: https://arxiv.org/abs/2509.17167
+    - https://dl.acm.org/doi/10.1145/3696410.3714595
+
+- Heart Failure Project using LLM agents for stress management
+    - https://www.sciencedirect.com/science/article/pii/S1071581925000710; https://pmc.ncbi.nlm.nih.gov/articles/PMC12487504/pdf/12888_2025_Article_7391.pdf; https://dl.acm.org/doi/10.1145/3717511.3747062
+
+- Agents for Care Navigation Tool: https://pmc.ncbi.nlm.nih.gov/articles/PMC11285660/
+
+- Clinical Trial (https://clinicaltrials.gov/ and MIMIC)
+    - LLM for patient chart review (https://www.nature.com/articles/s41746-025-01433-4)
+    - TrialGPT: https://www.nature.com/articles/s41467-024-53081-z
+    - Criteria2SQL: https://pubmed.ncbi.nlm.nih.gov/38697494/
+    - Text2SQL reasoning: https://arxiv.org/abs/2504.15077
+
+- Mental Health Counseling
+    - https://aclanthology.org/2025.findings-naacl.418.pdf
+    - CARE-RAG: https://arxiv.org/abs/2511.15994
+    - Systematic Review: https://mental.jmir.org/2025/1/e78410
+    - https://www.nature.com/articles/s44184-024-00056-z
+
+- Others
+    - CPT coding for surgery reports: https://ai.nejm.org/doi/full/10.1056/AIdbp2300040
+    - LongCOVID Question and Answer: https://arxiv.org/abs/2510.15782
+    - Pathology Imaging Diagnosis: https://github.com/embedded-robotics/path-rag
+    - LLM for clinical decision support (triage: https://www.nature.com/articles/s41746-025-01684-1)
+    - Agentic AI for pre-op and post-op care for surgery center: https://bmcmusculoskeletdisord.biomedcentral.com/articles/10.1186/s12891-023-06607-3
+    - PTSD prediction (LLM tabular data prediction)
+    - Stroke prediction (time series, graph mining)
+
+- Datasets:
+    - MedHELM: LLM for different clinical tasks (https://crfm.stanford.edu/helm/medhelm/latest/)
+    - LLM for clinical QA (PubMed QA, MedQA, https://arxiv.org/html/2402.16040v3)
+    - MedAgent Benchmark: https://ai.nejm.org/doi/full/10.1056/AIdbp2500144
+
 ## More Examples
 
 ### General
