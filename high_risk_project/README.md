@@ -57,6 +57,49 @@ If you like to work on LLM related topics. Here is the [summary I wrote](NIPSSum
 [Knowledge graph in reasoning](https://proceedings.neurips.cc/paper_files/paper/2021/file/d367eef13f90793bd8121e2f675f0dc2-Paper.pdf)
 [Microsoft AutoGen agent for LLM (Go to Publications for ideas.)](https://www.microsoft.com/en-us/research/project/autogen/(Chi%20Wang))
 
+### Synthetic Data
+[Synthicity](https://github.com/vanderschaarlab/synthcity)
+
+### Ethical and Fairness LLM
+[Impersonation in context learning](https://arxiv.org/abs/2305.14930)
+
+### LLM For Biology
+[Protein finetuning for PPI](https://www.mlsb.io/papers_2023/Parameter-Efficient_Fine-Tuning_of_Protein_Language_Models_Improves_Prediction_of_Protein-Protein_Interactions.pdf)
+[BioCLIP for image and text pair for protein](https://openreview.net/forum?id=LvlqEaXJbe)
+
+### Medical VQA
+[BLIP](https://huggingface.co/docs/transformers/model_doc/blip), has better performance than CLIP
+[NeMO](https://www.nvidia.com/en-us/ai-data-science/generative-ai/nemo-framework/), NVIDIA Healthcare for medical imaging
+[LLaVA-Med](https://github.com/microsoft/LLaVA-Med,%20https://arxiv.org/pdf/2306.00890.pdf)
+[InstructBLIP](https://arxiv.org/abs/2305.06500) (instruction tuning)
+[Visual instruction tuning](https://arxiv.org/abs/2304.08485)
+[Aurora](https://arxiv.org/abs/2305.08381), efficient fine-tuning from multimodality data
+[Image and text alignment using few-shot learning](https://arxiv.org/abs/2301.11990)
+[Expert knowledge for medical VQA](https://arxiv.org/pdf/2307.11986.pdf)
+
+### GPT
+
+[HuggingGPT, solving issues using GPT and huggingface tools](https://arxiv.org/pdf/2303.17580.pdf)
+[Self alignment](https://arxiv.org/abs/2305.03047)
+[Directional Prompting](https://arxiv.org/abs/2302.11520)
+[Post-hoc explanation to improve LLM](https://arxiv.org/pdf/2305.11426.pdf)
+[Instructional tuning](https://arxiv.org/abs/2306.04751)
+
+### XAI
+
+[Concept-based explanation](https://openreview.net/pdf?id=8AB7AXaLIX5)
+[Su-In Lee](https://aims.cs.washington.edu/su-in-lee) and her team [applied simple shape methods to various healthcare domains](https://www.medrxiv.org/content/10.1101/2023.06.07.23291119v1.full.pdf) with great success. Explanation has to be tied together with context and user relevance. The evaluation metrics for explainability should be faithful to dataset, faithful to algorithm, and useful to users, 
+
+### Dataset
+
+[Quilt-1M](https://arxiv.org/abs/2306.11207), 1M image-text pairs for pathology
+[DataComp](https://www.datacomp.ai/), 12.8 Billion image and text pairs for common crawl
+[Quilt-LLaVA](https://arxiv.org/abs/2312.04746) has 107K image and text pairs for pathology images
+[INSPECT](https://arxiv.org/abs/2311.10798), Chest X-ray integrated dataset
+[Multimodal](https://arxiv.org/pdf/2311.04937.pdf#:~:text=MC%2DBEC%20focuses%20on%20clinically,test%20splits%20and%20evaluation%20metrics.) benchmark dataset for emergency care
+[EHRShot](https://arxiv.org/abs/2307.02028), benchmark for few-shot evaluation of LLM
+[EHRXQA](https://arxiv.org/abs/2310.18652), chest x-ray VAQ dataset
+
 ## Project Steps
 
 ### Step 1: Form a Project Plan
