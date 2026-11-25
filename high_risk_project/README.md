@@ -79,75 +79,75 @@ If you like to work on LLM related topics. Here is the [summary I wrote](NIPSSum
 ## More Examples
 
 ### General
-[Using ChatGPT for health risk prediction](https://arxiv.org/abs/2210.10723)
-[Deep learning classification to yield diagnosis classification](https://arxiv.org/pdf/2003.00827.pdf)
-[Using Shapley to understand disparity](https://arxiv.org/pdf/2111.08168.pdf)
-[Explainable AI on COVID patients](https://www.medrxiv.org/content/10.1101/2020.06.07.20124933v1.full.pdf)
-[Longitudinal patient stratification](https://proceedings.mlr.press/v158/carr21a/carr21a.pdf)
-[eICU length of stay prediction](https://proceedings.mlr.press/v158/carr21a/carr21a.pdf)
-[Explainable AI: DeepLift for readmission prediction](https://proceedings.mlr.press/v158/carr21a/carr21a.pdf)
-[Patient embedding](https://proceedings.neurips.cc/paper/2018/file/934b535800b1cba8f96a5d72f72f1611-Paper.pdf)
-[Patient feature importance using feature vector](https://arxiv.org/pdf/2111.05898.pdf)
-[Temporal patient data encoding](https://arxiv.org/pdf/2011.11235.pdf)
-[Confounding factor identification](https://arxiv.org/pdf/2011.08753.pdf)
+- [Using ChatGPT for health risk prediction](https://arxiv.org/abs/2210.10723)
+- [Deep learning classification to yield diagnosis classification](https://arxiv.org/pdf/2003.00827.pdf)
+- [Using Shapley to understand disparity](https://arxiv.org/pdf/2111.08168.pdf)
+- [Explainable AI on COVID patients](https://www.medrxiv.org/content/10.1101/2020.06.07.20124933v1.full.pdf)
+- [Longitudinal patient stratification](https://proceedings.mlr.press/v158/carr21a/carr21a.pdf)
+- [eICU length of stay prediction](https://proceedings.mlr.press/v158/carr21a/carr21a.pdf)
+- [Explainable AI: DeepLift for readmission prediction](https://proceedings.mlr.press/v158/carr21a/carr21a.pdf)
+- [Patient embedding](https://proceedings.neurips.cc/paper/2018/file/934b535800b1cba8f96a5d72f72f1611-Paper.pdf)
+- [Patient feature importance using feature vector](https://arxiv.org/pdf/2111.05898.pdf)
+- [Temporal patient data encoding](https://arxiv.org/pdf/2011.11235.pdf)
+- [Confounding factor identification](https://arxiv.org/pdf/2011.08753.pdf)
 
 ### LLLM Agents (Research Frontend)
-[CoALA, could be a framework which can be used for LLM agent for healthcare domain](https://arxiv.org/abs/2309.02427)
-[World Model, This one is more for robot agents, not sure how to apply it to healthcare.](https://arxiv.org/pdf/2305.14992.pdf)
-[LLM and social reasoning](https://arxiv.org/pdf/2306.15448.pdf)
-[Dissecting CoT](https://arxiv.org/pdf/2305.18869.pdf)
-[Meta in context learning](https://arxiv.org/abs/2110.15943)
-[Large Language model meets world model](https://arxiv.org/pdf/2305.10626.pdf)
-[In-context reasoning](https://arxiv.org/pdf/2305.06349.pdf)
-[PlanBench, benchmark for planning of LLM (but more for robotics)](https://arxiv.org/abs/2206.10498)
-[Interactive planning in Openworld](https://arxiv.org/abs/2302.01560)
-[Concept grounding in specific domains](https://openreview.net/attachment?id=sq4o3tjWaj&name=pdf)
-[Agent reasoning and planning](https://arxiv.org/pdf/2312.05230.pdf)
-[Knowledge graph in reasoning](https://proceedings.neurips.cc/paper_files/paper/2021/file/d367eef13f90793bd8121e2f675f0dc2-Paper.pdf)
-[Microsoft AutoGen agent for LLM (Go to Publications for ideas.)](https://www.microsoft.com/en-us/research/project/autogen/(Chi%20Wang))
+- [CoALA, could be a framework which can be used for LLM agent for healthcare domain](https://arxiv.org/abs/2309.02427)
+- [World Model, This one is more for robot agents, not sure how to apply it to healthcare.](https://arxiv.org/pdf/2305.14992.pdf)
+- [LLM and social reasoning](https://arxiv.org/pdf/2306.15448.pdf)
+- [Dissecting CoT](https://arxiv.org/pdf/2305.18869.pdf)
+- [Meta in context learning](https://arxiv.org/abs/2110.15943)
+- [Large Language model meets world model](https://arxiv.org/pdf/2305.10626.pdf)
+- [In-context reasoning](https://arxiv.org/pdf/2305.06349.pdf)
+- [PlanBench, benchmark for planning of LLM (but more for robotics)](https://arxiv.org/abs/2206.10498)
+- [Interactive planning in Openworld](https://arxiv.org/abs/2302.01560)
+- [Concept grounding in specific domains](https://openreview.net/attachment?id=sq4o3tjWaj&name=pdf)
+- [Agent reasoning and planning](https://arxiv.org/pdf/2312.05230.pdf)
+- [Knowledge graph in reasoning](https://proceedings.neurips.cc/paper_files/paper/2021/file/d367eef13f90793bd8121e2f675f0dc2-Paper.pdf)
+- [Microsoft AutoGen agent for LLM (Go to Publications for ideas.)](https://www.microsoft.com/en-us/research/project/autogen/(Chi%20Wang))
 
 ### Synthetic Data
-[Synthicity](https://github.com/vanderschaarlab/synthcity)
+- [Synthicity](https://github.com/vanderschaarlab/synthcity)
 
 ### Ethical and Fairness LLM
-[Impersonation in context learning](https://arxiv.org/abs/2305.14930)
+- [Impersonation in context learning](https://arxiv.org/abs/2305.14930)
 
 ### LLM For Biology
-[Protein finetuning for PPI](https://www.mlsb.io/papers_2023/Parameter-Efficient_Fine-Tuning_of_Protein_Language_Models_Improves_Prediction_of_Protein-Protein_Interactions.pdf)
-[BioCLIP for image and text pair for protein](https://openreview.net/forum?id=LvlqEaXJbe)
+- [Protein finetuning for PPI](https://www.mlsb.io/papers_2023/Parameter-Efficient_Fine-Tuning_of_Protein_Language_Models_Improves_Prediction_of_Protein-Protein_Interactions.pdf)
+- [BioCLIP for image and text pair for protein](https://openreview.net/forum?id=LvlqEaXJbe)
 
 ### Medical VQA
-[BLIP](https://huggingface.co/docs/transformers/model_doc/blip), has better performance than CLIP
-[NeMO](https://www.nvidia.com/en-us/ai-data-science/generative-ai/nemo-framework/), NVIDIA Healthcare for medical imaging
-[LLaVA-Med](https://github.com/microsoft/LLaVA-Med,%20https://arxiv.org/pdf/2306.00890.pdf)
-[InstructBLIP](https://arxiv.org/abs/2305.06500) (instruction tuning)
-[Visual instruction tuning](https://arxiv.org/abs/2304.08485)
-[Aurora](https://arxiv.org/abs/2305.08381), efficient fine-tuning from multimodality data
-[Image and text alignment using few-shot learning](https://arxiv.org/abs/2301.11990)
-[Expert knowledge for medical VQA](https://arxiv.org/pdf/2307.11986.pdf)
+- [BLIP](https://huggingface.co/docs/transformers/model_doc/blip), has better performance than CLIP
+- [NeMO](https://www.nvidia.com/en-us/ai-data-science/generative-ai/nemo-framework/), NVIDIA Healthcare for medical imaging
+- [LLaVA-Med](https://github.com/microsoft/LLaVA-Med,%20https://arxiv.org/pdf/2306.00890.pdf)
+- [InstructBLIP](https://arxiv.org/abs/2305.06500) (instruction tuning)
+- [Visual instruction tuning](https://arxiv.org/abs/2304.08485)
+- [Aurora](https://arxiv.org/abs/2305.08381), efficient fine-tuning from multimodality data
+- [Image and text alignment using few-shot learning](https://arxiv.org/abs/2301.11990)
+- [Expert knowledge for medical VQA](https://arxiv.org/pdf/2307.11986.pdf)
 
 ### GPT
 
-[HuggingGPT, solving issues using GPT and huggingface tools](https://arxiv.org/pdf/2303.17580.pdf)
-[Self alignment](https://arxiv.org/abs/2305.03047)
-[Directional Prompting](https://arxiv.org/abs/2302.11520)
-[Post-hoc explanation to improve LLM](https://arxiv.org/pdf/2305.11426.pdf)
-[Instructional tuning](https://arxiv.org/abs/2306.04751)
+- [HuggingGPT, solving issues using GPT and huggingface tools](https://arxiv.org/pdf/2303.17580.pdf)
+- [Self alignment](https://arxiv.org/abs/2305.03047)
+- [Directional Prompting](https://arxiv.org/abs/2302.11520)
+- [Post-hoc explanation to improve LLM](https://arxiv.org/pdf/2305.11426.pdf)
+- [Instructional tuning](https://arxiv.org/abs/2306.04751)
 
 ### XAI
 
-[Concept-based explanation](https://openreview.net/pdf?id=8AB7AXaLIX5)
-[Su-In Lee](https://aims.cs.washington.edu/su-in-lee) and her team [applied simple shape methods to various healthcare domains](https://www.medrxiv.org/content/10.1101/2023.06.07.23291119v1.full.pdf) with great success. Explanation has to be tied together with context and user relevance. The evaluation metrics for explainability should be faithful to dataset, faithful to algorithm, and useful to users, 
+- [Concept-based explanation](https://openreview.net/pdf?id=8AB7AXaLIX5)
+- [Su-In Lee](https://aims.cs.washington.edu/su-in-lee) and her team [applied simple shape methods to various healthcare domains](https://www.medrxiv.org/content/10.1101/2023.06.07.23291119v1.full.pdf) with great success. Explanation has to be tied together with context and user relevance. The evaluation metrics for explainability should be faithful to dataset, faithful to algorithm, and useful to users, 
 
 ### Dataset
 
-[Quilt-1M](https://arxiv.org/abs/2306.11207), 1M image-text pairs for pathology
-[DataComp](https://www.datacomp.ai/), 12.8 Billion image and text pairs for common crawl
-[Quilt-LLaVA](https://arxiv.org/abs/2312.04746) has 107K image and text pairs for pathology images
-[INSPECT](https://arxiv.org/abs/2311.10798), Chest X-ray integrated dataset
-[Multimodal](https://arxiv.org/pdf/2311.04937.pdf#:~:text=MC%2DBEC%20focuses%20on%20clinically,test%20splits%20and%20evaluation%20metrics.) benchmark dataset for emergency care
-[EHRShot](https://arxiv.org/abs/2307.02028), benchmark for few-shot evaluation of LLM
-[EHRXQA](https://arxiv.org/abs/2310.18652), chest x-ray VAQ dataset
+- [Quilt-1M](https://arxiv.org/abs/2306.11207), 1M image-text pairs for pathology
+- [DataComp](https://www.datacomp.ai/), 12.8 Billion image and text pairs for common crawl
+- [Quilt-LLaVA](https://arxiv.org/abs/2312.04746) has 107K image and text pairs for pathology images
+- [INSPECT](https://arxiv.org/abs/2311.10798), Chest X-ray integrated dataset
+- [Multimodal](https://arxiv.org/pdf/2311.04937.pdf#:~:text=MC%2DBEC%20focuses%20on%20clinically,test%20splits%20and%20evaluation%20metrics.) benchmark dataset for emergency care
+- [EHRShot](https://arxiv.org/abs/2307.02028), benchmark for few-shot evaluation of LLM
+- [EHRXQA](https://arxiv.org/abs/2310.18652), chest x-ray VAQ dataset
 
 ## Project Steps
 
@@ -159,41 +159,33 @@ If you have need help shaping and scoping your project, feel free to visit Offic
 
 ### Step 2: Write your Report
 
-Write an approximately 5-10 page report about your findings. We recommend that you use the ACM workshop paper template
-
- for formatting. 
+Write an approximately 5-10 page report about your findings. We recommend that you use the [ACM workshop paper template](https://authors.acm.org/proceedings/production-information/taps-production-workflow) for formatting. 
 
 Your report should include: 
 
-    Introduction - Clearly state the problem you wanted to solve. Be persuasive, and convince your readers that this problem is important.
-    Related Work - List 2 or 3 related projects and how they dealt with the same or a similar problem. You can try starting your search on Google Scholar
-
-. It is even better to choose peer-reviewed articles from journals or conferences related to your topic. You have access to a wide selection of scholarly journals through the library catalogs
-
-    . 
-    Methodology - Outline the methods you took to deal with the problem you laid out in the introduction section. This section must include at least one figure that illustrates your workflow. Your figure may detail how data was collected and processed or how your methods were implemented and applied.
-    Result - Outline your major results. Tell your readers about the impact or usefulness of what you discovered.
-    Conclusion - Summarize your project. Then, point out the future directions or things can be improved or expanded upon in the future.
+- Introduction - Clearly state the problem you wanted to solve. Be persuasive, and convince your readers that this problem is important.
+- Related Work - List 2 or 3 related projects and how they dealt with the same or a similar problem. You can try starting your search on [Google Scholar](https://scholar.google.com/). It is even better to choose peer-reviewed articles from journals or conferences related to your topic. You have access to a wide selection of scholarly journals through the [library catalogs](https://www.lib.utexas.edu/). 
+- Methodology - Outline the methods you took to deal with the problem you laid out in the introduction section. This section must include at least one figure that illustrates your workflow. Your figure may detail how data was collected and processed or how your methods were implemented and applied.
+- Result - Outline your major results. Tell your readers about the impact or usefulness of what you discovered.
+- Conclusion - Summarize your project. Then, point out the future directions or things can be improved or expanded upon in the future.
 
 ### Step 3: Record Your Presentation
 
 After you have completed your report, record a presentation about your project that tells your audience all about your work. This presentation should be approximately 5-10 minutes and should include:
 
-    Introduction - What is your project about? Why is it important?
-    Method - Details about your methods including data and methodology.
-    Results - What are your major results and their implications?
-    Future Directions - What are things that you would do differently if you had the chance to redo the project? What are the future directions do you think the project could go in?
-    Demo (optional) - Show your code or do a short demo of your project.
+- Introduction - What is your project about? Why is it important?
+- Method - Details about your methods including data and methodology.
+- Results - What are your major results and their implications?
+- Future Directions - What are things that you would do differently if you had the chance to redo the project? What are the future directions do you think the project could go in?
+- Demo (optional) - Show your code or do a short demo of your project.
 
-You are required to use slides to present this information. There are a lot of options for recording a slide deck with audio or video, including the tools built into PowerPoint, Zoom, and Panopto
-
-. 
+You are required to use slides to present this information. There are a lot of options for recording a slide deck with audio or video, including the tools built into PowerPoint, Zoom, and Panopto. 
 
 Once you have your video file, upload it into the assignment folder in Panopto. Please label your video with the last names and first initials of all team members. 
 
 ## Deliverables
 
-    A report of approximately 5-10 pages using the ACM template 
-    Presentation slides
-    Code (notebook or link to your Github or other codebase). Ensure it is properly shared.
-    Presentation video (~ 5-10 min.) 
+1. A report of approximately 5-10 pages using the ACM template 
+2. Presentation slides
+3. Code (notebook or link to your Github or other codebase). Ensure it is properly shared.
+4. Presentation video (~ 5-10 min.) 
