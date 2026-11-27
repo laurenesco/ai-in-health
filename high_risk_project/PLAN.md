@@ -2,7 +2,7 @@
 
 Perform XAI analysis on an existing healthcare deep learning model to see with what confidence an outcome can be explained.
 
-## Models Considered
+## Popular Deep Learning Models
 
 | Model Name | Subdomain | Model Type | Parameters | Active Parameters | Reasons why I would use it | Reasons why I wouldn't use it | Link |
 | :--------- | :-------- | :--------- | :--------: | :---------------: |:------------------------- | :---------------------------- | :--- |
@@ -17,8 +17,11 @@ Perform XAI analysis on an existing healthcare deep learning model to see with w
 | ClinicalBERT | Medical notes | | | | | | https://huggingface.co/medicalai/ClinicalBERT |
 | RAD-DINO | Chest X-ray | Vision transformer | 86.6M | - | | | https://huggingface.co/microsoft/rad-dino |
 | Bio_ClinicalBERT | Medical notes | Masked language model (BERT) | | - | | | https://huggingface.co/emilyalsentzer/Bio_ClinicalBERT |
+| CheXNet | Chest X-Ray | Vision CNN | | | | | | Unavailable |
 
-## Sources
+## Model Identification Sources
 [Ant Group Begins Open-Weight Release of LingSante Medical AI Models](https://www.unite.ai/ant-group-begins-open-weight-release-of-lingsante-medical-ai-models/)
 [The “Open Weight” Revolution in Healthcare: Google Just Handed Developers the Keys to Medical AI](https://medium.com/@joeljohnsonthomas77/the-open-weight-revolution-in-healthcare-google-just-handed-developers-the-keys-to-medical-ai-4340f2ef9811)
 [Open-Weight Medical LLMs 2026](https://presenc.ai/research/open-weight-medical-llms-2026)
+
+## XAI Method Review
