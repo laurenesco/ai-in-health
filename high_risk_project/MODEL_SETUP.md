@@ -2,15 +2,14 @@
 
 1. Setup
 
-- Open a Colab or Kaggle GPU notebook and install PyTorch, torchvision, Captum and pytorch-grad-cam.
-- Download a pneumonia chest X-ray dataset (e.g. the Kaggle pediatric set).
-- Split the data by patient, not by image, to avoid leakage.
+- Download a pneumonia chest X-ray dataset
+- Verify the data is split by patient to avoid leakage
 
-2. Prepare the data
+2. Prepare the data to be used with ImageNet weights
 
-- Resize to 224×224 and convert to 3 channels.
-- Normalize with ImageNet mean and standard deviation.
-- Use light augmentation (small rotations and brightness shifts), but no flips if left/right matters.
+- Resize to 224×224 and convert to 3 channels
+- Normalize with ImageNet mean and standard deviation
+- Use light augmentation (small rotations and brightness shifts)
 
 3. Load the pretrained model
 
