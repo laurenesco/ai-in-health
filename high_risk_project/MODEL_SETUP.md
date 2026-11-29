@@ -29,7 +29,7 @@
 
 6. Evaluate
 
-- Report AUROC, sensitivity, specificity and the confusion matrix on a held-out test set.
+- Report AUROC, sensitivity, specificity, and the confusion matrix on a held-out test set.
 
 7. Explain (XAI)
 
